@@ -1,0 +1,15 @@
+{
+	"users": [
+		{
+			"id": 0,
+			"nome": "Gadyel"
+		}
+	],
+	"books":[
+		{
+			"id": 0,
+			"titulo": "Harry Potter",
+			"idUser": 0
+		}
+	]
+}
