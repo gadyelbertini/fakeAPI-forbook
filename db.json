@@ -2,14 +2,59 @@
 	"users": [
 		{
 			"id": 0,
+			"userinfo":{
+				"name": "",
+				"cpf": 0,
+				"birth": 0
+			},
+			"address": {
+				"cep": 0,
+				"state": "",
+				"city": "",
+				"neighborhood": "",
+				"road": "",
+				"number": 0,
+				"complement": ""
+			},
+			"logininfo": {
+				"e-mail": "",
+				"phone": 0,
+				"password": ""
+			},
+			"idproducts": [0]
+		},
+		{
+			"id": 0,
 			"nome": "Gadyel"
 		}
 	],
 	"books":[
 		{
+			"isbn13": 0,
+			"1sbn10": 0,
+			"thumbnail": "",
+			"title": "",
+			"subtitle": "",
+			"author": "",
+			"synopsis": "",
+			"year": 0
+		}
+	],
+	"products":[
+		{
 			"id": 0,
-			"titulo": "Harry Potter",
-			"idUser": 0
+			"iduser": 0,
+			"isbn": 0,
+			"value": 0,
+			"description": "",
+			"condition": "",
+			"images": {
+				"image1": "",
+				"image2": "",
+				"image3": "",
+				"image4": "",
+				"image5": ""
+			}
 		}
 	]
 }
